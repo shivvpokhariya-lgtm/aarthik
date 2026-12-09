@@ -236,6 +236,12 @@ Tax rules encoded (FY 2025-26): new-regime slabs 0–4L nil, 4–8L 5%, 8–12L 
 
 ---
 
+## Fonts
+
+The six Geist font files the CSS references live in `client/public/fonts/` in this repo (`geist-sans/Geist-Variable.woff2`, `Geist-Bold.woff2`, `Geist-SemiBold.woff2`, `Geist-Medium.woff2`, `Geist-Regular.woff2`, `geist-mono/GeistMono-Variable.woff2`), so a fresh clone renders with the exact intended typography. The other 39 font files and `client/public/abyss-diamond.jpg` are not referenced by any code and are not needed.
+
+---
+
 ## What is NOT in this repo (and why)
 
 - `node_modules/` — installed by `npm install` from `package-lock.json`; never committed.
@@ -243,8 +249,7 @@ Tax rules encoded (FY 2025-26): new-regime slabs 0–4L nil, 4–8L 5%, 8–12L 
 - `server/db/aarthik.db` — the live SQLite database with real user data; created on first run and seeded with the demo user. Never commit a database.
 - `server/.env` — real secrets (JWT secret, API keys). Only the placeholder `server/.env.example` is committed.
 - `uploads/` / `server/uploads/` — temporary uploaded statement files (deleted after parsing).
-- `screenshots/`, root `assets/` and `fonts/` — build artefacts and local copies; not part of the source.
-- Binary font assets — the CSS references six Geist font files under `client/public/fonts/` (`geist-sans/Geist-Variable.woff2`, `Geist-Bold.woff2`, `Geist-SemiBold.woff2`, `Geist-Medium.woff2`, `Geist-Regular.woff2`, `geist-mono/GeistMono-Variable.woff2`). These are **not** in this repo (the GitHub API only accepts text files): copy those six files from the original project folder for the identical look; the app still runs without them (the font falls back to system fonts). The other 39 font files and `client/public/abyss-diamond.jpg` are not referenced by any code and are not needed.
+- `screenshots/`, root `assets/` and `fonts/` — build artefacts and local copies; not part of the source. (The six Geist font files the CSS actually references are an exception — see Fonts above.)
 
 ---
 
