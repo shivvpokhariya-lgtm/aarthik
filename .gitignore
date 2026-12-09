@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Build artefacts (local copies)
+assets/
+fonts/
+
+# Environment & secrets — never commit
+.env
+.env.local
+.env.*.local
+
+# Local database with real user data
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded statements (temp files, deleted after parsing)
+uploads/
+server/uploads/
+
+# Screenshots
+screenshots/
+
+# Logs
+*.log
+logs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
