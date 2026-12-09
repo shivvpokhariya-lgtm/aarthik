@@ -6,6 +6,12 @@ Built for people who want to see exactly where their money goes — salary, free
 
 > **Aarthik is not a Chartered Accountant, and it never claims to be one.** Tax notes are general information with their assumptions shown. Every figure the AI reports comes from SQL computed over your ledger — it never estimates or guesses unrecorded numbers.
 
+## Live demo
+
+**[shivvpokhariya-lgtm.github.io/aarthik](https://shivvpokhariya-lgtm.github.io/aarthik/)**
+
+This is the frontend only — the landing page and app shell. Login, the demo vault, ledger, budgets, and AI chat need the local server running (see Quick start), because GitHub Pages can't run the Express + SQLite backend.
+
 ---
 
 ## Features
